@@ -20,7 +20,7 @@ public class DivisaoSegura {
                 System.out.println("Erro: você deve didgitar apenas números inteiros.");           
             scanner.nextInt();
             } catch (ArithmeticException e) {
-                System.out.println("Erro: nãp é possivel dividir por zero.");
+                System.out.println("Erro: não é possivel dividir por zero.");
             } catch (Exception e) {
             System.out.println("Ocorreu um erro inespeerado.");
             }
